@@ -1,0 +1,9 @@
+.portfolio {
+  max-width: var(--max-width);
+  margin: 0 auto;
+  padding: 0 var(--content-padding);
+}
+
+.portfolio > section {
+  padding: var(--space-4xl) 0;
+}

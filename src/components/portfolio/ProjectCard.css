@@ -1,0 +1,118 @@
+.project-card {
+  background: var(--color-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  transition: transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1),
+              box-shadow 0.3s ease,
+              border-color 0.3s ease;
+  border: 1px solid transparent;
+  cursor: pointer;
+}
+
+.project-card:hover,
+.project-card:focus-visible {
+  transform: translateY(-6px) scale(1.01);
+  box-shadow: var(--shadow-lg);
+  border-color: var(--color-accent);
+  outline: none;
+}
+
+.project-card__media {
+  position: relative;
+}
+
+.project-card:hover .thumb__img {
+  transform: scale(1.05);
+}
+
+/* Corner badges over the thumbnail */
+.project-card__badge {
+  position: absolute;
+  top: 10px;
+  font-size: 0.72rem;
+  font-weight: 800;
+  letter-spacing: 0.02em;
+  padding: 4px 10px;
+  border-radius: var(--radius-full);
+  backdrop-filter: blur(4px);
+  z-index: 2;
+}
+
+.project-card__badge--play {
+  left: 10px;
+  background: rgba(198, 64, 42, 0.92);
+  color: var(--color-white);
+}
+
+.project-card__badge--itch {
+  right: 10px;
+  background: rgba(44, 39, 35, 0.82);
+  color: var(--color-cream);
+}
+
+.project-card__body {
+  padding: var(--space-lg);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+  flex: 1;
+}
+
+.project-card__header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: var(--space-sm);
+}
+
+.project-card__title {
+  margin: 0;
+  font-size: 1.25rem;
+}
+
+.project-card__year {
+  background: var(--color-cream);
+  border-radius: var(--radius-full);
+  padding: 2px 10px;
+  font-size: 0.8rem;
+  font-weight: 700;
+  color: var(--color-muted);
+  white-space: nowrap;
+}
+
+.project-card__pitch {
+  font-size: 0.95rem;
+  line-height: 1.6;
+  color: var(--color-ink);
+}
+
+.project-card__tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-top: auto;
+  padding-top: var(--space-xs);
+}
+
+.project-card__tag {
+  background: var(--color-cream);
+  border-radius: var(--radius-full);
+  padding: 4px 12px;
+  font-size: 0.8rem;
+  font-weight: 600;
+  color: var(--color-ink);
+}
+
+.project-card__more {
+  color: var(--color-accent);
+  font-weight: 700;
+  font-size: 0.85rem;
+  transition: color 0.2s ease;
+}
+
+.project-card:hover .project-card__more {
+  color: var(--color-accent-hover);
+}

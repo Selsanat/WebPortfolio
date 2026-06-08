@@ -1,0 +1,58 @@
+.education h2 {
+  margin-bottom: var(--space-xl);
+}
+
+.education__card {
+  background: var(--color-card);
+  border-radius: var(--radius-lg);
+  box-shadow: var(--shadow-sm);
+  padding: var(--space-xl);
+  display: flex;
+  flex-direction: column;
+  gap: var(--space-sm);
+}
+
+.education__school {
+  margin: 0;
+}
+
+.education__program {
+  font-size: 1.05rem;
+  color: var(--color-ink);
+}
+
+.education__meta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+}
+
+.education__pill {
+  background: var(--color-cream);
+  border-radius: var(--radius-full);
+  padding: 4px 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-muted);
+}
+
+.education__details {
+  font-size: 0.95rem;
+  color: var(--color-muted);
+}
+
+.education__coursework {
+  display: flex;
+  flex-wrap: wrap;
+  gap: var(--space-sm);
+  margin-top: var(--space-sm);
+}
+
+.education__tag {
+  background: var(--color-cream);
+  border-radius: var(--radius-full);
+  padding: 4px 12px;
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--color-ink);
+}

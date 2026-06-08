@@ -1,0 +1,97 @@
+.hero {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero__content {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+}
+
+.hero__name {
+  animation: fadeInUp 0.6s ease both;
+}
+
+.hero__title {
+  font-size: 1.5rem;
+  font-weight: 700;
+  color: var(--color-accent);
+  margin-top: var(--space-sm);
+  animation: fadeInUp 0.6s ease 0.1s both;
+}
+
+.hero__oneliner {
+  color: var(--color-muted);
+  max-width: 600px;
+  text-align: center;
+  margin-top: var(--space-lg);
+  animation: fadeInUp 0.6s ease 0.2s both;
+}
+
+.hero__links {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: var(--space-xl);
+  justify-content: center;
+  animation: fadeInUp 0.6s ease 0.3s both;
+}
+
+.hero__link {
+  border: 2px solid var(--color-ink);
+  border-radius: var(--radius-full);
+  padding: 10px 24px;
+  text-decoration: none;
+  color: var(--color-ink);
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: all 0.2s ease;
+}
+
+.hero__link:hover {
+  background: var(--color-ink);
+  color: var(--color-cream);
+  transform: translateY(-2px);
+  box-shadow: var(--shadow-sm);
+}
+
+.hero__scroll-indicator {
+  position: absolute;
+  bottom: 32px;
+  animation: fadeIn 0.6s ease 0.5s both;
+}
+
+.hero__chevron {
+  display: block;
+  font-size: 1.5rem;
+  color: var(--color-muted);
+  animation: bounce 2s infinite;
+}
+
+@keyframes bounce {
+  0%, 100% { transform: translateY(0); }
+  50% { transform: translateY(8px); }
+}
+
+@media (max-width: 768px) {
+  .hero__title {
+    font-size: 1.25rem;
+  }
+
+  .hero__links {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    width: 100%;
+    max-width: 320px;
+  }
+
+  .hero__link {
+    text-align: center;
+  }
+}

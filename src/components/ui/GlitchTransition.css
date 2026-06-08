@@ -1,0 +1,28 @@
+.curtain-transition {
+  position: fixed;
+  inset: 0;
+  z-index: 10000;
+  pointer-events: none;
+}
+
+.curtain-transition__half {
+  position: absolute;
+  left: 0;
+  width: 100%;
+  height: 50%;
+  background: #0a0a0a;
+}
+
+.curtain-transition__top {
+  top: 0;
+}
+
+.curtain-transition__bottom {
+  bottom: 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .curtain-transition {
+    display: none !important;
+  }
+}

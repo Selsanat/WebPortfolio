@@ -1,0 +1,29 @@
+@import './styles/reset.css';
+@import './styles/variables.css';
+@import './styles/typography.css';
+@import './styles/animations.css';
+
+body {
+  background-color: var(--color-cream);
+}
+
+#root {
+  min-height: 100vh;
+}
+
+:focus-visible {
+  outline: 2px solid var(--color-accent);
+  outline-offset: 2px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+
+  html {
+    scroll-behavior: auto;
+  }
+}
